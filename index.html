@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en"><head>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZJWC6DHDZ5');</script>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="author" content="Janmesh Kumar"><meta name="color-scheme" content="light" />
+<link rel="icon" href="/favicon.png" />
+<title>Heat Pump Calculators — Size, COP, HSPF2, vs Gas, Payback (Free)</title>
+<meta name="description" content="Free heat pump calculators: size at design temperature with capacity retention, COP and cost per MMBTU, heat pump vs gas furnace break-even, payback, aux strip heat cost, HSPF2/SEER2 checker." />
+<link rel="canonical" href="https://activemuse5.github.io/heat-pump-calculators/" />
+<meta property="og:type" content="website" /><meta property="og:title" content="Heat Pump Calculators — Size, COP, HSPF2, vs Gas, Payback (Free)" />
+<meta property="og:description" content="Size a heat pump for your design temperature, price heat by COP, check HSPF2 tiers and see honestly when gas still wins — free, no sign-up." />
+<meta property="og:url" content="https://activemuse5.github.io/heat-pump-calculators/" /><meta name="twitter:card" content="summary" />
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Heat Pump Calculators",
+   "url": "https://activemuse5.github.io/heat-pump-calculators/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "description": "Free heat pump calculators: size at design temperature with capacity retention, COP and cost per MMBTU, heat pump vs gas furnace break-even, payback, auxiliary strip heat cost, HSPF2 and SEER2 checker."
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What size heat pump do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start from a Manual J heat load for your home at your local design temperature, then divide by the share of nameplate capacity the unit still delivers at that temperature, taken from the manufacturer capacity table. A 36,000 BTU/h design load with 70% capacity retention needs 36,000 / 0.70 = 51,429 BTU/h of nominal capacity, about 4.29 tons. A 48,000 BTU/h unit at the same retention delivers 33,600 BTU/h, leaving a 2,400 BTU/h shortfall for auxiliary heat on the coldest hours. Tool 1 runs this check."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is COP on a heat pump?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "COP, the coefficient of performance, is heat delivered divided by electricity used, at one set of conditions. A unit putting out 9 kW of heat while drawing 3 kW has a COP of 3.00: every kilowatt-hour buys three kilowatt-hours of heat. At $0.17 per kWh that heat costs $0.0567 per kWh, or $16.61 per MMBTU. Electric resistance heat has a COP of exactly 1, so the same electricity costs $49.82 per MMBTU as strip heat. COP falls as outdoor temperature drops, so a single COP number is a snapshot, not a season. Tool 2 converts COP to cost."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does HSPF2 mean, and what are the tiers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "HSPF2 is the seasonal heating efficiency rating: total heat delivered over a test season in BTU divided by total electricity in watt-hours, so dividing by 3.412 gives an approximate seasonal COP. An HSPF2 of 8.5 is a seasonal COP of about 2.49, and a SEER2 of 15.2 is a cooling COP of about 4.45. For split systems the federal minimum HSPF2 is 7.5 and ENERGY STAR starts at 7.8. Cold-climate certification needs more than HSPF2: at least 8.1 for ducted or 8.5 for non-ducted, plus COP of 1.75 or better at 5 \u00b0F and at least 70% of 47 \u00b0F capacity retained at 5 \u00b0F. Tool 6 checks the tier."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a heat pump cheaper to run than a gas furnace?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on your electricity price, gas price, furnace efficiency and the heat pump seasonal COP. For 50 MMBTU of heat over a season at a seasonal COP of 2.5 and $0.17 per kWh, a heat pump uses 5,861 kWh and costs $996.44. A 95% AFUE furnace burning gas at $1.50 per therm uses 526.3 therms and costs $789.47, so gas wins at those rates. The heat pump would need a seasonal COP of 3.16 to break even, or electricity at $0.1347 per kWh at COP 2.5. Enter your own bill rates in Tool 3; the answer flips in many regions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does auxiliary strip heat cost to run?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Strip heat is electric resistance, so its COP is 1 and every kilowatt-hour becomes one kilowatt-hour of heat. A 10 kW strip running 4 hours a day for 30 days uses 1,200 kWh; at $0.17 per kWh that is $6.80 a day and $204.00 for the month. That is why controls lock strip heat out until the heat pump genuinely cannot hold temperature, and why sizing for the design temperature matters. Tool 5 prices your strip hours."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does a heat pump take to pay back?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Simple payback is the extra installed cost over the alternative divided by the annual saving. Paying $4,000 more to save $450 a year pays back in 8.89 years, and over a 15-year horizon the net is 15 x $450 - $4,000 = $2,750, or $37.50 a month of saving. Simple payback ignores financing, maintenance, energy price changes and equipment life, so treat it as a first screen, not a promise. If the annual saving is zero or negative there is no payback at any horizon. Tool 4 does the division."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do heat pumps work in cold weather, down to 5 \u00b0F?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Modern cold-climate models are certified to keep heating at 5 \u00b0F, but capacity and COP both fall as it gets colder, which is exactly what the certification tests measure: COP of at least 1.75 at 5 \u00b0F and at least 70% of the 47 \u00b0F rated capacity still available at 5 \u00b0F, on top of HSPF2 floors of 8.1 ducted or 8.5 non-ducted and SEER2 floors. Below the balance point, auxiliary heat covers the gap. Check the manufacturer capacity table at your design temperature rather than the nameplate, and size with Tool 1."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are these heat pump figures exact, and is this installation advice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. They are planning estimates built from published rating definitions and simple arithmetic, using defaults you should replace with your Manual J load, the manufacturer capacity table for the exact model, and the rates on your own bills. They say nothing about tax credits or rebates, which have their own eligibility rules. Electrical panel capacity, refrigerant work, duct design, permits and local code belong to a licensed HVAC installer, whose site assessment overrides any estimate here."
+     }
+    }
+   ]
+  }
+ ]
+}</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#be123c; --accent-dark:#881337;
+    --tint:#fff1f2; --tint-line:#fecdd3; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:auto}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .skip-link{position:absolute;left:8px;top:-64px;z-index:100;background:var(--accent-dark);color:#fff;font-weight:700;padding:10px 16px;border-radius:0 0 10px 10px;text-decoration:none}
+  .skip-link:focus{top:0;outline:3px solid var(--ink);outline-offset:2px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool.wide{grid-column:1 / -1}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .fields.three{grid-template-columns:1fr 1fr 1fr}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field.full{grid-column:1 / -1}
+  .loads{margin-bottom:14px}
+  .loadrow{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:end;margin-bottom:8px}
+  .loadrow .field{min-width:0}
+  .loadrow .field input{min-width:0;padding:9px 6px}
+  .loadrow .field label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .loadrow .lname{font-weight:700;font-size:.95rem;padding-bottom:10px}
+  .loadhead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:8px;font-size:.78rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stats.four{grid-template-columns:repeat(4,1fr)}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .warn{background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:12px 14px;color:#7f1d1d;font-size:.95rem}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0 0 10px;color:var(--muted);font-size:.93rem}
+  .trust p:last-child{margin-bottom:0}
+  table.ref{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+  .ref-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.ref th,table.ref td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  table.ref th{background:var(--tint);color:var(--accent-dark)}
+  table.ref tr:last-child td{border-bottom:0}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    .tool.wide{grid-column:auto}
+    .stats.four{grid-template-columns:1fr 1fr}
+    .fields.three{grid-template-columns:1fr}
+    .tool{padding:16px}
+    table.ref{font-size:.8rem}
+    table.ref th,table.ref td{padding:7px 6px}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+  @media print{
+    nav,.chips,.start,.links{display:none}
+    body{background:#fff;color:#000}
+    .tool,.guide,details,.trust .box{break-inside:avoid;box-shadow:none}
+    .result,.worked{background:#fff}
+    a{color:#000;text-decoration:none}
+  }
+</style><script>var _ld=0;function _load3p(){if(_ld)return;_ld=1;setTimeout(function(){var a=document.createElement('script');a.async=true;a.src='https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5';document.head.appendChild(a);var b=document.createElement('script');b.async=true;b.crossOrigin='anonymous';b.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212';document.head.appendChild(b);},300);}addEventListener('scroll',_load3p,{passive:true,once:true});addEventListener('touchstart',_load3p,{passive:true,once:true});addEventListener('click',_load3p,{once:true});setTimeout(_load3p,6000);</script></head><body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<nav aria-label="Main"><div class="wrap"><a class="brand" href="#main"><svg class="am-logo" width="30" height="30" viewBox="0 0 48 48" role="img" aria-label="Active Muse logo" style="flex:none;vertical-align:middle;border-radius:7px"><rect width="48" height="48" rx="11" fill="#2563eb"/><rect x="11" y="7" width="26" height="34" rx="5" fill="#ffffff"/><rect x="15" y="11" width="18" height="7" rx="2" fill="#2563eb"/><circle cx="18" cy="24" r="2.4" fill="#1e293b"/><circle cx="24" cy="24" r="2.4" fill="#1e293b"/><circle cx="30" cy="24" r="2.4" fill="#1e293b"/><circle cx="18" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="24" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="30" cy="30.5" r="2.4" fill="#1e293b"/><circle cx="18" cy="37" r="2.4" fill="#1e293b"/><circle cx="24" cy="37" r="2.4" fill="#1e293b"/><circle cx="30" cy="37" r="2.4" fill="#2563eb"/></svg> Heat Pump Calculators</a>
+<a class="nl" href="#tools">Calculators</a><a class="nl" href="#guides">Guides</a><a class="nl" href="#faq">FAQ</a><a class="nl" href="#about">About</a></div></nav>
+<main id="main" class="wrap">
+<header class="hero" id="top"><h1>Heat Pump Calculators</h1>
+<p>A heat pump is sold by a nameplate number measured in mild weather, rated by seasonal figures few buyers can translate into money, and compared against gas with rules of thumb that ignore local prices. These six free calculators close those gaps: size at your design temperature after capacity loss, turn COP into a cost per unit of heat, run an honest heat-pump-versus-gas season, work out payback, price auxiliary strip heat, and check what an HSPF2 rating actually reaches. Formulas are shown, defaults are replaceable, and your inputs never leave the browser.</p>
+<div class="chips"><span class="chip"><b>6</b> free calculators</span><span class="chip">Design-temperature sizing</span><span class="chip">No sign-up</span><span class="chip">Runs in your browser</span></div>
+<p class="start">Start here: <a href="#t1">what size heat pump do I need?</a> — then check <a href="#t3">heat pump vs gas at your rates</a>.</p></header>
+<section id="tools"><h2 class="sec">The calculators</h2>
+<p class="secsub">Defaults are a worked example, not a recommendation. Swap in your Manual J load, the capacity table for the exact model, and the rates printed on your own bills.</p>
+<div class="grid"><article class="tool" id="t1"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4a2 2 0 1 0-4 0v9.3a4.5 4.5 0 1 0 4 0z"/><path d="M12 9v7"/></svg></div><div><h3>1. Heat Pump Size at Design Temperature</h3><p>Nameplate capacity you need once cold-weather capacity loss is counted.</p></div></div>
+<div class="fields"><div class="field"><label for="t1-load">Design heat load (BTU/h)</label><input id="t1-load" type="number" step="any" value="36000"></div><div class="field"><label for="t1-ret">Capacity retained at design temp (%)</label><input id="t1-ret" type="number" step="any" value="70"></div><div class="field"><label for="t1-chosen">Nominal size you are considering (BTU/h)</label><input id="t1-chosen" type="number" step="any" value="48000"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Nominal capacity needed</div><div class="big" id="t1-big">51,429 <small>BTU/h nominal needed (4.29 tons)</small></div><div class="stats"><div class="stat"><div class="v" id="t1-s1">15.07 kW</div><div class="k">nominal needed, in kW</div></div><div class="stat"><div class="v" id="t1-s2">2,400 BTU/h</div><div class="k">aux shortfall with chosen unit</div></div></div></div>
+<p class="formula">Formula: <code>nominal needed = design load / (retention / 100)</code>; kW = BTU/h / 3,412; tons = BTU/h / 12,000 (here 51,429 / 12,000 = 4.29). Read retention from the manufacturer capacity table at your design temperature — ENERGY STAR cold-climate models must retain at least 70% of their 47 °F capacity at 5 °F.</p></article><article class="tool" id="t2"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div><div><h3>2. COP &amp; Cost per Unit of Heat</h3><p>What a kilowatt-hour of heat really costs at a given COP.</p></div></div>
+<div class="fields"><div class="field"><label for="t2-out">Heat output (kW)</label><input id="t2-out" type="number" step="any" value="9"></div><div class="field"><label for="t2-in">Power input (kW)</label><input id="t2-in" type="number" step="any" value="3"></div><div class="field"><label for="t2-price">Electricity ($/kWh)</label><input id="t2-price" type="number" step="any" value="0.17"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Coefficient of performance</div><div class="big" id="t2-big">3.00 <small>COP</small></div><div class="stats"><div class="stat"><div class="v" id="t2-s1">$0.0567</div><div class="k">per kWh of heat</div></div><div class="stat"><div class="v" id="t2-s2">$16.61</div><div class="k">per MMBTU of heat</div></div></div></div>
+<p class="formula">Formula: <code>COP = heat out / power in</code>; cost per kWh of heat = price / COP; per MMBTU = 293.07 kWh / COP × price. Resistance heat (COP 1) at this price costs $49.82 per MMBTU — the gap is the whole point of a heat pump.</p></article><article class="tool" id="t3"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7l7-4 7 4M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0zM17 13l2-6 2 6a3.5 3.5 0 0 1-4 0z"/></svg></div><div><h3>3. Heat Pump vs Gas Furnace</h3><p>Season running cost at your rates — gas wins at the defaults.</p></div></div>
+<div class="fields"><div class="field"><label for="t3-mmbtu">Seasonal heat needed (MMBTU)</label><input id="t3-mmbtu" type="number" step="any" value="50"></div><div class="field"><label for="t3-cop">Seasonal COP</label><input id="t3-cop" type="number" step="any" value="2.5"></div><div class="field"><label for="t3-elec">Electricity ($/kWh)</label><input id="t3-elec" type="number" step="any" value="0.17"></div><div class="field"><label for="t3-gas">Gas ($/therm)</label><input id="t3-gas" type="number" step="any" value="1.5"></div><div class="field"><label for="t3-afue">Furnace AFUE (%)</label><input id="t3-afue" type="number" step="any" value="95"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Cheaper option at these rates</div><div class="big" id="t3-big">$789.47 <small>/season on gas</small></div><div class="stats"><div class="stat"><div class="v" id="t3-s1">$996.44/season</div><div class="k">heat pump running cost</div></div><div class="stat"><div class="v" id="t3-s2">3.16</div><div class="k">break-even seasonal COP</div></div></div></div>
+<p class="formula">Heat pump: <code>kWh = MMBTU × 293.07 / COP</code> = 5,861 kWh here. Gas: <code>therms = MMBTU × 10 / (AFUE / 100)</code> = 526.3 therms. At COP 2.5 the break-even electricity price is $0.1347/kWh; above it, gas is cheaper at these inputs.</p></article><article class="tool" id="t4"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><div><h3>4. Payback Calculator</h3><p>Simple payback on the extra cost over the alternative system.</p></div></div>
+<div class="fields"><div class="field"><label for="t4-extra">Extra installed cost vs alternative ($)</label><input id="t4-extra" type="number" step="any" value="4000"></div><div class="field"><label for="t4-save">Annual saving ($/year)</label><input id="t4-save" type="number" step="any" value="450"></div><div class="field"><label for="t4-years">Years horizon</label><input id="t4-years" type="number" step="any" value="15"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Payback period</div><div class="big" id="t4-big">8.89 <small>years simple payback</small></div><div class="stats"><div class="stat"><div class="v" id="t4-s1">$2,750</div><div class="k">net over the horizon</div></div><div class="stat"><div class="v" id="t4-s2">$37.50/month</div><div class="k">saving, monthly</div></div></div></div>
+<p class="formula">Formula: <code>payback = extra cost / annual saving</code>; net = saving × years − extra cost. Simple payback ignores financing, maintenance and price changes — a screening number, not a guarantee.</p></article><article class="tool" id="t5"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M7 3v3M12 3v3M17 3v3M7 9v3M12 9v3M17 9v3M7 15v3M12 15v3M17 15v3"/></svg></div><div><h3>5. Backup (Aux) Strip Heat Cost</h3><p>What resistance backup heat costs while it runs.</p></div></div>
+<div class="fields"><div class="field"><label for="t5-kw">Strip heat (kW)</label><input id="t5-kw" type="number" step="any" value="10"></div><div class="field"><label for="t5-hours">Hours per day</label><input id="t5-hours" type="number" step="any" value="4"></div><div class="field"><label for="t5-days">Days</label><input id="t5-days" type="number" step="any" value="30"></div><div class="field"><label for="t5-price">Electricity ($/kWh)</label><input id="t5-price" type="number" step="any" value="0.17"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Aux heat cost</div><div class="big" id="t5-big">$204.00 <small>total strip heat cost</small></div><div class="stats"><div class="stat"><div class="v" id="t5-s1">1,200 kWh</div><div class="k">electricity used</div></div><div class="stat"><div class="v" id="t5-s2">$6.80/day</div><div class="k">cost per day</div></div></div></div>
+<p class="formula">Formula: <code>kWh = kW × hours × days</code>; cost = kWh × price. Strip heat is resistance heat with COP 1 — every kWh in is one kWh of heat, with no heat-pump multiplier.</p></article><article class="tool" id="t6"><div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#be123c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><div><h3>6. HSPF2 Rating Checker &amp; Converter</h3><p>Seasonal COP from HSPF2, and which rating tier it reaches.</p></div></div>
+<div class="fields"><div class="field"><label for="t6-hspf2">HSPF2</label><input id="t6-hspf2" type="number" step="any" value="8.5"></div><div class="field"><label for="t6-seer2">SEER2</label><input id="t6-seer2" type="number" step="any" value="15.2"></div></div>
+<div class="result" aria-live="polite"><div class="big-label">Seasonal heating COP</div><div class="big" id="t6-big">2.49 <small>seasonal COP (from HSPF2)</small></div><div class="stats"><div class="stat"><div class="v" id="t6-s1">Cold-climate non-ducted HSPF2 floor met (8.5+)</div><div class="k">HSPF2 tier</div></div><div class="stat"><div class="v" id="t6-s2">4.45</div><div class="k">cooling COP (from SEER2)</div></div></div></div>
+<p class="formula">Formula: <code>seasonal COP ≈ HSPF2 / 3.412</code>; cooling COP ≈ SEER2 / 3.412. HSPF2 alone does not earn the cold-climate label: certification also requires COP ≥ 1.75 at 5 °F, at least 70% capacity retention at 5 °F versus 47 °F, and SEER2 floors.</p></article></div></section>
+<section id="guides"><h2 class="sec">Guides</h2><p class="secsub">Three short guides with the arithmetic worked through, so every calculator can be checked by hand.</p>
+<article class="guide"><h3>Guide 1 — Size at the design temperature, not the nameplate</h3>
+<p>The tonnage on a heat pump brochure is measured at 47 °F outdoors. On the coldest night your heating system is designed for, the same machine delivers only a fraction of that figure — the capacity retention in the manufacturer table. Sizing therefore runs backwards: take the home heat load at the design temperature from a Manual J calculation, and divide by the retention fraction to get the nominal capacity that still covers the load when it is cold. Skip this step and auxiliary strip heat quietly makes up the difference at resistance prices.</p>
+<p class="worked"><b>Worked example:</b> design load 36,000 BTU/h, retention 70% at the design temperature: nominal needed = 36,000 / 0.70 = <b>51,429 BTU/h</b>, about <b>15.07 kW</b> or <b>4.29 tons</b>. The 48,000 BTU/h unit a quote might propose delivers 48,000 × 0.70 = 33,600 BTU/h that night, a <b>2,400 BTU/h</b> shortfall handed to aux heat. Cold-climate certification exists precisely to bound this loss: at least 70% of 47 °F capacity retained at 5 °F.</p>
+<p>Retention varies a lot between models, and the balance point where aux heat starts depends on it, so always read the extended capacity table for the exact outdoor unit and indoor match — not a generic percentage.</p></article>
+<article class="guide"><h3>Guide 2 — COP, HSPF2, and what a unit of heat costs</h3>
+<p>COP is a snapshot: heat out divided by power in at one outdoor temperature. HSPF2 is the seasonal version, total BTU delivered over a test season per watt-hour consumed, so dividing HSPF2 by 3.412 converts it to an approximate seasonal COP. Either way, cost follows directly: divide your electricity price by the COP to get the price of a kilowatt-hour of heat, and multiply up by 293.07 kWh per MMBTU to compare against fuels priced by the therm.</p>
+<p class="worked"><b>Worked example:</b> 9 kW of heat from 3 kW in is COP <b>3.00</b>; at $0.17/kWh heat costs <b>$0.0567 per kWh</b> and <b>$16.61 per MMBTU</b>, against <b>$49.82 per MMBTU</b> for resistance heat at the same price. Seasonally, HSPF2 8.5 is a COP of about <b>2.49</b> and SEER2 15.2 a cooling COP of about <b>4.45</b> — useful conversions, but the HSPF2 tier alone never grants the cold-climate label, which also tests COP and capacity at 5 °F.</p>
+<p>Because COP slides as temperature falls, a seasonal figure built from your climate beats any single catalogue COP when you are estimating a winter bill.</p></article>
+<article class="guide"><h3>Guide 3 — When gas still wins: the break-even COP</h3>
+<p>Whether a heat pump undercuts a gas furnace is arithmetic, not ideology. A season needing a given amount of heat costs the heat pump that heat divided by its seasonal COP, priced in kilowatt-hours; the furnace burns the same heat divided by its AFUE, priced in therms. Set the two equal and solve for COP and you get the break-even efficiency your heat pump must beat at your local prices. Cheap gas and pricey electricity push that bar high; the reverse makes it trivial.</p>
+<p class="worked"><b>Worked example:</b> 50 MMBTU of seasonal heat. Heat pump at seasonal COP 2.5: 50 × 293.07 / 2.5 = <b>5,861 kWh</b>, at $0.17 a total of <b>$996.44</b>. Furnace at 95% AFUE: 50 × 10 / 0.95 = <b>526.3 therms</b>, at $1.50 a total of <b>$789.47</b>. Gas wins here, honestly: the heat pump would need a seasonal COP of <b>3.16</b>, or electricity at <b>$0.1347/kWh</b>, to draw level. Change either price and the verdict can flip.</p>
+<p>Running cost is only one term — installed cost, cooling value, carbon, and how long each system lasts belong in the decision too, which is what the payback calculator is for.</p></article>
+<div class="warn"><b>Safety and scope:</b> these are planning estimates. Proper sizing starts with a Manual J load calculation and the manufacturer capacity tables for the exact model; electrical panel capacity, refrigerant handling, duct design, permits and local code all sit with a licensed HVAC installer. Nothing here judges eligibility for tax credits or rebates, which carry their own rules — check the program terms directly.</div>
+</section>
+<section id="faq"><h2 class="sec">Frequently asked questions</h2><p class="secsub">Short answers, arithmetic included.</p><details><summary>What size heat pump do I need?</summary><div class="ans">Start from a Manual J heat load for your home at your local design temperature, then divide by the share of nameplate capacity the unit still delivers at that temperature, taken from the manufacturer capacity table. A 36,000 BTU/h design load with 70% capacity retention needs 36,000 / 0.70 = 51,429 BTU/h of nominal capacity, about 4.29 tons. A 48,000 BTU/h unit at the same retention delivers 33,600 BTU/h, leaving a 2,400 BTU/h shortfall for auxiliary heat on the coldest hours. Tool 1 runs this check.</div></details><details><summary>What is COP on a heat pump?</summary><div class="ans">COP, the coefficient of performance, is heat delivered divided by electricity used, at one set of conditions. A unit putting out 9 kW of heat while drawing 3 kW has a COP of 3.00: every kilowatt-hour buys three kilowatt-hours of heat. At $0.17 per kWh that heat costs $0.0567 per kWh, or $16.61 per MMBTU. Electric resistance heat has a COP of exactly 1, so the same electricity costs $49.82 per MMBTU as strip heat. COP falls as outdoor temperature drops, so a single COP number is a snapshot, not a season. Tool 2 converts COP to cost.</div></details><details><summary>What does HSPF2 mean, and what are the tiers?</summary><div class="ans">HSPF2 is the seasonal heating efficiency rating: total heat delivered over a test season in BTU divided by total electricity in watt-hours, so dividing by 3.412 gives an approximate seasonal COP. An HSPF2 of 8.5 is a seasonal COP of about 2.49, and a SEER2 of 15.2 is a cooling COP of about 4.45. For split systems the federal minimum HSPF2 is 7.5 and ENERGY STAR starts at 7.8. Cold-climate certification needs more than HSPF2: at least 8.1 for ducted or 8.5 for non-ducted, plus COP of 1.75 or better at 5 °F and at least 70% of 47 °F capacity retained at 5 °F. Tool 6 checks the tier.</div></details><details><summary>Is a heat pump cheaper to run than a gas furnace?</summary><div class="ans">It depends on your electricity price, gas price, furnace efficiency and the heat pump seasonal COP. For 50 MMBTU of heat over a season at a seasonal COP of 2.5 and $0.17 per kWh, a heat pump uses 5,861 kWh and costs $996.44. A 95% AFUE furnace burning gas at $1.50 per therm uses 526.3 therms and costs $789.47, so gas wins at those rates. The heat pump would need a seasonal COP of 3.16 to break even, or electricity at $0.1347 per kWh at COP 2.5. Enter your own bill rates in Tool 3; the answer flips in many regions.</div></details><details><summary>How much does auxiliary strip heat cost to run?</summary><div class="ans">Strip heat is electric resistance, so its COP is 1 and every kilowatt-hour becomes one kilowatt-hour of heat. A 10 kW strip running 4 hours a day for 30 days uses 1,200 kWh; at $0.17 per kWh that is $6.80 a day and $204.00 for the month. That is why controls lock strip heat out until the heat pump genuinely cannot hold temperature, and why sizing for the design temperature matters. Tool 5 prices your strip hours.</div></details><details><summary>How long does a heat pump take to pay back?</summary><div class="ans">Simple payback is the extra installed cost over the alternative divided by the annual saving. Paying $4,000 more to save $450 a year pays back in 8.89 years, and over a 15-year horizon the net is 15 x $450 - $4,000 = $2,750, or $37.50 a month of saving. Simple payback ignores financing, maintenance, energy price changes and equipment life, so treat it as a first screen, not a promise. If the annual saving is zero or negative there is no payback at any horizon. Tool 4 does the division.</div></details><details><summary>Do heat pumps work in cold weather, down to 5 °F?</summary><div class="ans">Modern cold-climate models are certified to keep heating at 5 °F, but capacity and COP both fall as it gets colder, which is exactly what the certification tests measure: COP of at least 1.75 at 5 °F and at least 70% of the 47 °F rated capacity still available at 5 °F, on top of HSPF2 floors of 8.1 ducted or 8.5 non-ducted and SEER2 floors. Below the balance point, auxiliary heat covers the gap. Check the manufacturer capacity table at your design temperature rather than the nameplate, and size with Tool 1.</div></details><details><summary>Are these heat pump figures exact, and is this installation advice?</summary><div class="ans">No. They are planning estimates built from published rating definitions and simple arithmetic, using defaults you should replace with your Manual J load, the manufacturer capacity table for the exact model, and the rates on your own bills. They say nothing about tax credits or rebates, which have their own eligibility rules. Electrical panel capacity, refrigerant work, duct design, permits and local code belong to a licensed HVAC installer, whose site assessment overrides any estimate here.</div></details></section>
+<section id="more"><h2 class="sec">More free calculators</h2><p class="secsub">Neighbouring collections from the same library.</p>
+<div class="links">
+<a href="https://activemuse5.github.io/gas-heating-bill-calculators/">Gas &amp; Heating Bill</a>
+<a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy</a>
+<a href="https://activemuse5.github.io/hvac-ac-calculators/">HVAC &amp; AC</a>
+<a href="https://activemuse5.github.io/insulation-heat-loss-calculators/">Insulation &amp; Heat Loss</a>
+<a href="https://activemuse5.github.io/plumbing-water-heater-calculators/">Plumbing &amp; Water Heater</a>
+<a href="https://activemuse5.github.io/generator-calculators/">Generator Sizing</a>
+<a href="https://activemuse5.github.io/">All calculators</a>
+</div></section>
+<section id="about"><h2 class="sec">About, privacy and terms</h2>
+<div class="trust">
+<div class="box"><h3>About</h3><p>Heat Pump Calculators is a free, single-page collection kept by Janmesh Kumar, an individual based in India. Every result shows its formula and every rating threshold is stated on the page, so a number can be traced rather than trusted. Treat the outputs as planning estimates for comparing options — not as sizing sign-off, installation guidance, or advice about incentives.</p>
+<p>Questions or corrections: <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a></p></div>
+<div class="box"><h3>Privacy</h3><p>Nothing you type into a calculator is transmitted or stored; the maths happens on your device. Visit counting uses Google Analytics in aggregate, and its script loads lazily — after a scroll, tap or click, or a few seconds in. There are no accounts to create and no personal data is sold.</p></div>
+<div class="box"><h3>Terms</h3><p>Estimates here support planning only. A Manual J load calculation, the manufacturer capacity tables, electrical and building code, permit requirements and a licensed HVAC installer all outrank a web calculator. Verify load, capacity at your design temperature, panel capacity and duct suitability before purchase or installation; we accept no liability for decisions taken from an estimate.</p></div>
+<div class="box"><h3>Affiliate disclosure</h3><p>At present this page contains no affiliate links and earns nothing from any product or brand mentioned. Should that ever change, the links will be disclosed here and beside the link itself, and no commercial arrangement will alter a formula, a default or a result.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p><strong>Heat Pump Calculators</strong> — free planning estimates, formulas on show.</p>
+<p>Maintained by Janmesh Kumar · <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> · <a href="https://activemuse5.github.io/">All calculator collections</a></p></div></footer>
+<script>
+function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?0:v;}
+function set(id,t){document.getElementById(id).textContent=t;}
+function fmt(x,d){return x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function calc(){
+ var ret=Math.max(1,n('t1-ret'))/100,need=n('t1-load')/ret,short=Math.max(0,n('t1-load')-n('t1-chosen')*ret);
+ document.getElementById('t1-big').innerHTML=fmt(need,0)+' <small>BTU/h nominal needed ('+fmt(need/12000,2)+' tons)</small>';
+ set('t1-s1',fmt(need/3412,2)+' kW');set('t1-s2',fmt(short,0)+' BTU/h');
+ var cop=n('t2-in')>0?n('t2-out')/n('t2-in'):0;
+ document.getElementById('t2-big').innerHTML=fmt(cop,2)+' <small>COP</small>';
+ set('t2-s1',cop>0?'$'+fmt(n('t2-price')/cop,4):'—');set('t2-s2',cop>0?'$'+fmt(293.07/cop*n('t2-price'),2):'—');
+ var afue=Math.max(1,n('t3-afue'))/100,scop=Math.max(0.01,n('t3-cop'));
+ var hp=n('t3-mmbtu')*293.07/scop*n('t3-elec'),gas=n('t3-mmbtu')*10/afue*n('t3-gas');
+ var be=n('t3-gas')>0?(293.07*n('t3-elec'))/(n('t3-gas')*10/afue):0;
+ document.getElementById('t3-big').innerHTML='$'+fmt(Math.min(hp,gas),2)+' <small>/season on '+(gas<=hp?'gas':'heat pump')+'</small>';
+ set('t3-s1','$'+fmt(hp,2)+'/season');set('t3-s2',fmt(be,2));
+ var save=n('t4-save');
+ document.getElementById('t4-big').innerHTML=save>0?fmt(n('t4-extra')/save,2)+' <small>years simple payback</small>':'— <small>no payback at this saving</small>';
+ set('t4-s1','$'+fmt(save*n('t4-years')-n('t4-extra'),0));set('t4-s2','$'+fmt(save/12,2)+'/month');
+ var kwh=n('t5-kw')*n('t5-hours')*n('t5-days');
+ document.getElementById('t5-big').innerHTML='$'+fmt(kwh*n('t5-price'),2)+' <small>total strip heat cost</small>';
+ set('t5-s1',fmt(kwh,0)+' kWh');set('t5-s2','$'+fmt(n('t5-kw')*n('t5-hours')*n('t5-price'),2)+'/day');
+ var h=n('t6-hspf2');
+ document.getElementById('t6-big').innerHTML=fmt(h/3.412,2)+' <small>seasonal COP (from HSPF2)</small>';
+ set('t6-s1',h<7.5?'Below federal split minimum (7.5)':h<7.8?'Meets federal minimum; below ENERGY STAR (7.8)':h<8.1?'ENERGY STAR level (7.8+)':h<8.5?'Cold-climate ducted HSPF2 floor met (8.1+)':'Cold-climate non-ducted HSPF2 floor met (8.5+)');
+ set('t6-s2',fmt(n('t6-seer2')/3.412,2));
+}
+document.querySelectorAll('input').forEach(function(el){el.addEventListener('input',calc);});
+calc();
+</script></body></html>
