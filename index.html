@@ -206,6 +206,17 @@
     .result .big{font-size:1.8rem}
     nav a.nl{padding:8px 6px;font-size:.86rem}
   }
+  @media (forced-colors: active){
+    /* Tint/shadow emphasis is forced away in this mode; replace it with edge weight. */
+    .tool,.guide,details,.trust .box,.chip,.stat,.links a,.icon{border-color:CanvasText}
+    .result,.worked{border:2px solid CanvasText}
+    .warn{border:3px double CanvasText}
+    .field input,.field select{border-color:ButtonBorder}
+    .field input:focus,.field select:focus,.skip-link:focus{outline-color:Highlight}
+    .skip-link{border:2px solid CanvasText}
+    table.ref th{border-bottom:2px solid CanvasText}
+    .am-logo{forced-color-adjust:none}
+  }
   @media print{
     nav,.chips,.start,.links{display:none}
     body{background:#fff;color:#000}
@@ -247,7 +258,7 @@
 <article class="guide"><h3>Guide 1 — Size at the design temperature, not the nameplate</h3>
 <p>The tonnage on a heat pump brochure is measured at 47 °F outdoors. On the coldest night your heating system is designed for, the same machine delivers only a fraction of that figure — the capacity retention in the manufacturer table. Sizing therefore runs backwards: take the home heat load at the design temperature from a Manual J calculation, and divide by the retention fraction to get the nominal capacity that still covers the load when it is cold. Skip this step and auxiliary strip heat quietly makes up the difference at resistance prices.</p>
 <p class="worked"><b>Worked example:</b> design load 36,000 BTU/h, retention 70% at the design temperature: nominal needed = 36,000 / 0.70 = <b>51,429 BTU/h</b>, about <b>15.07 kW</b> or <b>4.29 tons</b>. The 48,000 BTU/h unit a quote might propose delivers 48,000 × 0.70 = 33,600 BTU/h that night, a <b>2,400 BTU/h</b> shortfall handed to aux heat. Cold-climate certification exists precisely to bound this loss: at least 70% of 47 °F capacity retained at 5 °F.</p>
-<p>Retention varies a lot between models, and the balance point where aux heat starts depends on it, so always read the extended capacity table for the exact outdoor unit and indoor match — not a generic percentage.</p></article>
+<p>Retention varies a lot between models, and the balance point where aux heat starts depends on it, so always read the extended capacity table for the exact outdoor unit and indoor match — not a generic percentage. Capacity on paper also has to reach the rooms: the <a href="https://activemuse5.github.io/duct-ventilation-calculators/">duct and ventilation calculators</a> check duct size and airflow for the tonnage you settle on.</p></article>
 <article class="guide"><h3>Guide 2 — COP, HSPF2, and what a unit of heat costs</h3>
 <p>COP is a snapshot: heat out divided by power in at one outdoor temperature. HSPF2 is the seasonal version, total BTU delivered over a test season per watt-hour consumed, so dividing HSPF2 by 3.412 converts it to an approximate seasonal COP. Either way, cost follows directly: divide your electricity price by the COP to get the price of a kilowatt-hour of heat, and multiply up by 293.07 kWh per MMBTU to compare against fuels priced by the therm.</p>
 <p class="worked"><b>Worked example:</b> 9 kW of heat from 3 kW in is COP <b>3.00</b>; at $0.17/kWh heat costs <b>$0.0567 per kWh</b> and <b>$16.61 per MMBTU</b>, against <b>$49.82 per MMBTU</b> for resistance heat at the same price. Seasonally, HSPF2 8.5 is a COP of about <b>2.49</b> and SEER2 15.2 a cooling COP of about <b>4.45</b> — useful conversions, but the HSPF2 tier alone never grants the cold-climate label, which also tests COP and capacity at 5 °F.</p>
